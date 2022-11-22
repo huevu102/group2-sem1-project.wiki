@@ -2,9 +2,13 @@ Welcome to the group2-sem1-project wiki!
 
 ※ Figma: https://www.figma.com/file/dwR5stEuvXgHxxSrcliYP3/Untitled?node-id=2%3A19
 
+
 ※ DB: http://139.180.186.20/phpmyadmin/
 
 https://app.dbdesigner.net/designer/schema/new
+
+![DB-design](https://user-images.githubusercontent.com/98642149/203240386-1102c189-9883-4baa-8bac-29841d6b55b0.png)
+
 
 ※ 21/11/2022 comments:
 1. lazy loading
