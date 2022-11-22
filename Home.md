@@ -8,7 +8,8 @@ Welcome to the group2-sem1-project wiki!
 https://app.dbdesigner.net/designer/schema/new
 
 
-![DB-design](https://user-images.githubusercontent.com/98642149/203242473-42f2e759-e5ea-4763-b39c-3c11ae74e06c.png)
+![DB-design](https://user-images.githubusercontent.com/98642149/203260704-f8f18f35-d4ba-4a92-8157-2275ea2f5330.png)
+
 
 -Shipping methods: (1)DHL/ (2)USPS Priority Mail/ (3) In-store Delivery
 
