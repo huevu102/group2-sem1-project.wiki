@@ -40,13 +40,13 @@ create table group2_test_customers(
 
 create table group2_test_shipping_methods(
 	id int AUTO_INCREMENT PRIMARY KEY,
-    shipping_method varchar(255) NOT NULL
+    shipping_method varchar(255) NOT NULL UNIQUE
 );
 
 
 create table group2_test_payment_methods(
 	id int AUTO_INCREMENT PRIMARY KEY,
-    payment_method varchar(255) NOT NULL
+    payment_method varchar(255) NOT NULL UNIQUE
 );
 
 
