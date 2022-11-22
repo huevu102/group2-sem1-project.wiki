@@ -1,8 +1,9 @@
 create table group2_test_categories(
 	id int AUTO_INCREMENT PRIMARY KEY,
-    name varchar(255) NOT NULL,
-    sub_category(255) NOT NULL
+    name varchar(100) NOT NULL,
+    sub_category(100) NOT NULL
 );
+
 
 create table group2_test_products(
 	id int AUTO_INCREMENT PRIMARY KEY,
@@ -19,12 +20,14 @@ create table group2_test_products(
     size float
 );
 
+
 create table group2_test_medias(
 	id int AUTO_INCREMENT PRIMARY KEY,
     url varchar(255) NOT NULL,
     product_id int,
     FOREIGN KEY (product_id) REFERENCES group2_test_products (id)
 );
+
 
 create table group2_test_customers(
 	id int AUTO_INCREMENT PRIMARY KEY,
@@ -34,6 +37,7 @@ create table group2_test_customers(
     address varchar(255) NOT NULL
 );
 
+
 create table group2_test_shippings(
 	id int AUTO_INCREMENT PRIMARY KEY,
     shipping_method varchar(255) NOT NULL,
@@ -42,6 +46,7 @@ create table group2_test_shippings(
     receiver_phone varchar(20) NOT NULL,
     shipping_address varchar(255) NOT NULL
 );
+
 
 create table group2_test_orders(
 	code int AUTO_INCREMENT PRIMARY KEY,
@@ -55,6 +60,7 @@ create table group2_test_orders(
     status varchar(100)
 );
 
+
 create table group2_test_order_items(
     order_code int NOT NULL,
     FOREIGN KEY (order_code) REFERENCES group2_test_orders (code),
@@ -63,6 +69,7 @@ create table group2_test_order_items(
     quantity int NOT NULL CHECK (quantity > 0),
     price decimal CHECK (price > 0)
 );
+
 
 create table group2_test_reviews(
     customer_id int NOT NULL,
