@@ -38,13 +38,15 @@ create table group2_test_customers(
 );
 
 
-create table group2_test_shippings(
+create table group2_test_shipping_methods(
 	id int AUTO_INCREMENT PRIMARY KEY,
-    shipping_method varchar(255) NOT NULL,
-    shipping_fee decimal NOT NULL,
-    receiver_name varchar(255) NOT NULL,
-    receiver_phone varchar(20) NOT NULL,
-    shipping_address varchar(255) NOT NULL
+    shipping_method varchar(255) NOT NULL UNIQUE
+);
+
+
+create table group2_test_payment_methods(
+	id int AUTO_INCREMENT PRIMARY KEY,
+    payment_method varchar(255) NOT NULL UNIQUE
 );
 
 
@@ -54,10 +56,15 @@ create table group2_test_orders(
     grand_total decimal NOT NULL,
     customer_id int NOT NULL,
     FOREIGN KEY (customer_id) REFERENCES group2_test_customers (id),
+    status varchar(100),
     shipping_id int NOT NULL,
-    FOREIGN KEY (shipping_id) REFERENCES group2_test_shippings (id),
-    payment_method varchar(100) NOT NULL,
-    status varchar(100)
+    FOREIGN KEY (shipping_id) REFERENCES group2_test_shipping_methods (id),
+    shipping_fee decimal NOT NULL,
+    payment_id int NOT NULL,
+    FOREIGN KEY (payment_id) REFERENCES group2_test_payment_methods (id),
+    receiver_name varchar(255) NOT NULL,
+    receiver_phone varchar(20) NOT NULL,
+    shipping_address varchar(255) NOT NULL
 );
 
 
