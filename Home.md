@@ -11,6 +11,12 @@ https://app.dbdesigner.net/designer/schema/new
 ![DB-design](https://user-images.githubusercontent.com/98642149/203300266-f8bf7f00-01eb-4d92-8973-28ffc88943a9.png)
 
 
+<?>
+
+![Screen Shot 2022-11-22 at 19 21 27](https://user-images.githubusercontent.com/98642149/203312747-6bf013c9-5c01-417f-a01b-4f7c3f24797b.png)
+
+
+
 -Shipping methods: (1)DHL/ (2)USPS Priority Mail/ (3) In-store Delivery
 
 -Payment methods: (1)Credit card/ (2)Bank transfer/ (3)COD
