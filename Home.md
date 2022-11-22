@@ -11,7 +11,9 @@ https://app.dbdesigner.net/designer/schema/new
 ![DB-design](https://user-images.githubusercontent.com/98642149/203242473-42f2e759-e5ea-4763-b39c-3c11ae74e06c.png)
 
 -Shipping method: (1)DHL/ (2)USPS Priority Mail/ (3) In-store Delivery
+
 -Payment method: (1)Creadit card/ (2)Bank transfer/ (3)COD
+
 
 ※ 21/11/2022 comments:
 1. lazy loading
