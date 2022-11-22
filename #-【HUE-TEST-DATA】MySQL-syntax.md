@@ -16,7 +16,7 @@ create table group2_test_products(
     material varchar(100),
     jewellery_type varchar(100),
     collection varchar(100),
-    size int
+    size float
 );
 
 create table group2_test_medias(
