@@ -8,7 +8,7 @@ Welcome to the group2-sem1-project wiki!
 https://app.dbdesigner.net/designer/schema/new
 
 
-![Screen Shot 2022-11-22 at 19 21 27](https://user-images.githubusercontent.com/98642149/203312747-6bf013c9-5c01-417f-a01b-4f7c3f24797b.png)
+![Screen Shot 2022-11-22 at 20 09 51](https://user-images.githubusercontent.com/98642149/203543850-444a5838-cee0-4607-a8de-d63d6686d508.png)
 
 
 
