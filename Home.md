@@ -25,4 +25,4 @@ https://app.dbdesigner.net/designer/schema/new
 5. add to bag
 6. quickview
 7. search
-8. product-detail: tat offcanvas shopping cart khi click continue
+8. product-detail: tat offcanvas shopping bag khi click continue
