@@ -22,3 +22,6 @@ https://app.dbdesigner.net/designer/schema/new
 2. find ring size: UK/US/JP... thay đổi content khi đổi select hoặc bỏ select phần này
 3. page background -> change color cho đỡ nhạt nhòa (nhìn hơi tối khi lên máy chiếu -> cần khớp màu với máy chiếu (:)
 4. DB
+5. add to bag
+6. quickview
+7.search
