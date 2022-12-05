@@ -26,3 +26,6 @@ https://app.dbdesigner.net/designer/schema/new
 6. quickview
 7. search
 8. product-detail: tat offcanvas shopping bag khi click continue
+9. cart: check required accept policy
+10. check-out: check required place order/ shipping method
+11. track order
