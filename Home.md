@@ -22,7 +22,7 @@ https://app.dbdesigner.net/designer/schema/new
 3. page background -> change color cho đỡ nhạt nhòa (nhìn hơi tối khi lên máy chiếu -> cần khớp màu với máy chiếu (:)
 4. DB
 5. add to bag (HUE)
-7. search (HUE)
+7. search -> cannot search in /search page
 9. cart: check required accept policy
 10. check-out: check required place order/ shipping method
 11. track order
