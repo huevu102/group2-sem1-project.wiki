@@ -26,3 +26,4 @@ https://app.dbdesigner.net/designer/schema/new
 9. cart: check required accept policy
 10. check-out: check required place order/ shipping method
 11. track order
+12. product-deatil: zoom img error
